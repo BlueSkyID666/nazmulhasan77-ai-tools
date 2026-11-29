@@ -1,5 +1,23 @@
 # 🧠 Ultimate List of AI Tools – Categorized & Linked
 
+> A community-driven, developer-focused directory of AI tools, frameworks, agents, and infrastructure — from beginner-friendly apps to production-grade open-source systems.
+
+---
+
+## 📂 Deep-Dive Folders (Dedicated Directories)
+
+For serious developers and researchers, we maintain **dedicated sub-directories** with detailed tables, model comparisons, and resource links:
+
+| Folder | Description |
+|---|---|
+| [🧪 evals-harnesses/](./evals-harnesses/) | LLM evaluation frameworks, safety benchmarks, RAG evals, and coding benchmarks |
+| [🤖 coding-agents/](./coding-agents/) | Autonomous coding agents, agentic IDEs, and multi-agent frameworks |
+| [🔌 mcp-skills/](./mcp-skills/) | Model Context Protocol, MCP server implementations, and tool/skill frameworks |
+| [⚡ local-llms/](./local-llms/) | Local inference engines, model formats, quantization, and popular open models |
+| [📚 rag-vector/](./rag-vector/) | Vector databases, RAG frameworks, embedding models, and document parsers |
+
+---
+
 ### ✅ What You'll Find Here:
 - **Writing & Content Creation** – For blogs, ads, emails, and SEO.
 - **Design & Branding** – Logo makers, image editors, and brand builders.
