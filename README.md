@@ -9,8 +9,65 @@
 - **Productivity & Note-Taking** – Task managers and transcription tools.
 - **Business & SEO** – Smart tools to boost brand visibility.
 - **Chatbots & General AI Assistants** – Conversational AI for support and exploration.
+- **AI Harnesses & Evals** – Evaluation, testing, and benchmarking frameworks for LLMs.
+- **Autonomous Coding Agents** – AI agents that write, edit, and ship code end-to-end.
+- **MCP, Skills & Tool Protocols** – Open standards for connecting AI to data and tools.
+- **Local LLM Run-times** – Run powerful models offline on your own hardware.
+- **RAG & Vector Infrastructure** – Retrieval-augmented generation and vector databases.
 
 
+
+## 🧪 AI Evaluation & Testing Harnesses (Evals & Benchmarks)
+
+- [Promptfoo](https://www.promptfoo.dev/) – Open-source CLI and library to evaluate prompts, agents, and RAG pipelines with automated test cases.
+- [Inspect AI](https://ukgovernmentscienceinnovation.github.io/inspect_ai/) – Framework for large language model evaluations and safety testing by the UK AI Safety Institute.
+- [DeepEval](https://docs.confident-ai.com/) – Production-grade LLM evaluation framework with CI/CD integration and 14+ built-in metrics.
+- [Ragas](https://docs.ragas.io/) – Evaluation harness specifically designed for Retrieval Augmented Generation (RAG) pipeline quality assessment.
+- [SWE-bench](https://www.swebench.com/) – Benchmark for evaluating AI agents on real-world GitHub software engineering issues.
+- [Arize Phoenix](https://phoenix.arize.com/) – Open-source AI observability, LLM tracing, and evaluation tool for production systems.
+- [LangSmith](https://www.langchain.com/langsmith) – LLM application monitoring, evaluation, and debugging platform by LangChain.
+- [TruLens](https://www.trulens.org/) – Evaluate and track LLM-based applications using feedback functions and observability.
+
+## 🤖 Autonomous Coding Agents & Agentic IDEs
+
+- [Claude Code](https://www.anthropic.com/claude-code) – Anthropic's agentic command-line coding assistant that reads codebases, edits files, and runs terminal commands.
+- [Cursor](https://www.cursor.com/) – AI-first IDE built on VS Code with multi-file agentic composer and deep codebase understanding.
+- [Aider](https://aider.chat/) – Terminal-based AI pair programmer with git-aware multi-file editing and voice input support.
+- [OpenHands](https://www.all-hands.dev/) – Open-source platform (formerly OpenDevin) for autonomous software engineering agents.
+- [Cline](https://github.com/cline/cline) – Autonomous AI coding agent for VS Code that can execute shell commands, write tests, and browse the web.
+- [Windsurf](https://codeium.com/windsurf) – Agentic code editor by Codeium with cascaded multi-step actions and flow state.
+- [Devin](https://devin.ai/) – Fully autonomous AI software engineer that plans, codes, debugs, and deploys.
+- [SWE-agent](https://swe-agent.com/) – Open-source agent that autonomously fixes GitHub issues using Language Model Programs.
+
+## 🔌 Model Context Protocol (MCP), Skills & Tool Interfaces
+
+- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) – Anthropic's open standard for securely connecting AI assistants to external data sources and tools.
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) – Community-curated list of MCP server implementations covering GitHub, Slack, databases, file systems, and more.
+- [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/overview/) – Microsoft's open-source SDK for orchestrating AI agents with pluggable skills and memory.
+- [ToolLLM / ToolBench](https://github.com/OpenBMB/ToolBench) – Framework and benchmark for evaluating LLMs on 16,000+ real-world REST APIs.
+- [LangChain Tools](https://python.langchain.com/docs/integrations/tools/) – Extensive library of pre-built tools and function-calling wrappers for LLM agents.
+- [AutoGen](https://microsoft.github.io/autogen/) – Microsoft's framework for building multi-agent conversational systems with tool use.
+
+## ⚡ Local LLM Run-times & Inference Engines
+
+- [Ollama](https://ollama.com/) – Run Llama 3, Mistral, DeepSeek, Phi, and Gemma models locally in one command.
+- [vLLM](https://docs.vllm.ai/) – High-throughput and memory-efficient LLM serving engine using PagedAttention (best for GPUs).
+- [llama.cpp](https://github.com/ggerganov/llama.cpp) – Port of LLM inference in pure C/C++ with CPU and GPU support and no heavy dependencies.
+- [LM Studio](https://lmstudio.ai/) – Desktop GUI to discover, download, and run local LLMs with an OpenAI-compatible local server.
+- [SGLang](https://github.com/sgl-project/sglang) – Fast serving framework for complex LLM programs, structured generation, and multi-turn reasoning.
+- [Jan](https://jan.ai/) – Open-source ChatGPT alternative that runs entirely offline on your own machine.
+- [GPT4All](https://www.nomic.ai/gpt4all) – Run privacy-focused local LLMs on CPU with a simple desktop app.
+
+## 📚 RAG & Vector Infrastructure
+
+- [Qdrant](https://qdrant.tech/) – Open-source vector similarity search engine with extended filtering and production-ready Rust backend.
+- [ChromaDB](https://www.trychroma.com/) – Open-source embedding database designed for AI-native applications with simple Python API.
+- [Weaviate](https://weaviate.io/) – Open-source vector database with built-in ML models, BM25, and hybrid search support.
+- [Pinecone](https://www.pinecone.io/) – Managed vector database optimized for high-scale real-time similarity search.
+- [LlamaIndex](https://www.llamaindex.ai/) – Data framework for ingesting, indexing, and querying custom data with LLMs.
+- [LangChain](https://www.langchain.com/) – Framework for building context-aware, reasoning LLM applications and RAG pipelines.
+- [LangGraph](https://www.langchain.com/langgraph) – Library for building stateful, multi-actor agentic workflows with LLMs using graph-based orchestration.
+- [pgvector](https://github.com/pgvector/pgvector) – Open-source vector similarity search extension for PostgreSQL.
 
 ## 🧠 General-Purpose AI Assistants
 
