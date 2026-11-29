@@ -15,6 +15,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 | [🔌 mcp-skills/](./mcp-skills/) | Model Context Protocol, MCP server implementations, and tool/skill frameworks |
 | [⚡ local-llms/](./local-llms/) | Local inference engines, model formats, quantization, and popular open models |
 | [📚 rag-vector/](./rag-vector/) | Vector databases, RAG frameworks, embedding models, and document parsers |
+| [🛠️ skills/](./skills/) | Packaged Antigravity `.skill` files — reusable AI agent skill bundles for creative and technical workflows |
 
 ---
 
