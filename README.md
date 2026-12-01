@@ -16,6 +16,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 | [⚡ local-llms/](./local-llms/) | Local inference engines, model formats, quantization, and popular open models |
 | [📚 rag-vector/](./rag-vector/) | Vector databases, RAG frameworks, embedding models, and document parsers |
 | [🛠️ skills/](./skills/) | Packaged Antigravity `.skill` files — reusable AI agent skill bundles for creative and technical workflows |
+| [🎯 fine-tuning/](./fine-tuning/) | LLM fine-tuning frameworks, PEFT/quantized training, alignment tooling, and training datasets |
 
 ---
 
