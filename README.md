@@ -123,6 +123,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [Illustroke](https://illustroke.com/) – Turns text into SVG illustrations.  
 - [Magician (Figma Plugin)](https://magician.design/) – Text-to-design and animation in Figma.  
 - [FigJam AI](https://www.figma.com/figjam/) – Figma's collaboration AI assistant.  
+- [Kite (kite.new)](https://kite.new/) – Design tool your AI agents and your team share — Claude/ChatGPT/Cursor/Codex connect via hosted MCP and draw real editable layers in the same file your team edits live; Figma copy, HTML/React/Tailwind export; free plan.  
 - [Brandwell](https://www.brandwell.ai/) – AI blog generation for brand building.  
 
 ## 🎨 Image Generation & Editing
