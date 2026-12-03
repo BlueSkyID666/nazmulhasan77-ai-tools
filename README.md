@@ -182,6 +182,7 @@ For serious developers and researchers, we maintain **dedicated sub-directories*
 - [AskCodi](https://www.askcodi.com/) – Explains and writes code.  
 - [Codiga](https://www.codiga.io/) – Smart code review assistant.  
 - [CodeGPT](https://marketplace.visualstudio.com/items?itemName=DanielSanMedium.dscodegpt) – VS Code extension for GPT coding.  
+- [Orkas](https://github.com/Orkas-AI/Orkas) – Open-source desktop workspace for coordinating coding agents within local projects.
 - [Replit Ghostwriter](https://replit.com/site/ghostwriter) – Replit’s in-browser AI coding assistant.  
 - [YYLO](https://yylo.dev) – Open-source command-line orchestrator for coding agents, with typed task, validation, and merge boundaries.
 
